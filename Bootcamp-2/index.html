@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #container{
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .child{
+            border: 1px solid black;
+            width: 200px;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0dvw;
+        }
+        img{
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <input type="text" placeholder="Enter title here">
+    
+    <select name="" id="sort">
+
+        <option value="">Sort By Price</option>
+        <option value="low">Low to High</option>
+        <option value="high">High to Low</option>
+    </select>
+
+
+    <select name="" id="category">
+
+        <option value="">Filter By Category</option>
+        <option value="beauty">Beauty</option>
+        <option value="fragrances">Fragrances</option>
+        <option value="furniture">Furniture</option>
+        <option value="groceries">Groceries</option>
+    </select>
+
+    <div id="container">
+
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
